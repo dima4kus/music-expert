@@ -1,0 +1,64 @@
+parent	page	family	type	key_or_note	parameters
+1-2-1-8	9	loz-1.2.8	degrees	G+	I II IV VI III V VII I
+1-2-2-8	10	loz-1.2.8	degrees	F+	I II IV VI III V VII I
+2-1-1-3	16	loz-2.1.3	scales	E-	natural harmonic melodic
+2-1-1-4	17	loz-2.1.4	scales	G-	harmonic melodic
+2-1-1-5	17	loz-2.1.5	intervals	F	P1 m2 M2 m3 M3 P4 P5 m6 M6 m7 M7 P8
+2-1-2-3	18	loz-2.1.3	scales	B-	natural harmonic melodic
+2-1-2-4	18	loz-2.1.4	scales	D-	harmonic melodic
+2-1-2-5	18	loz-2.1.5	intervals	G	P1 m2 M2 m3 M3 P4 P5 m6 M6 m7 M7 P8
+2-2-1-1	19	loz-2.1.3	scales	E-	natural harmonic melodic
+2-2-2-1	20	loz-2.1.3	scales	D-	natural harmonic melodic
+2-3-1-5	22	loz-2.3.5	intervals	A+	P4@V m6@III P5@II m3@VI M2@IV P8@I
+2-3-2-5	24	loz-2.3.5	intervals	A+	P4@V m6@III P5@II m3@VI M2@IV P8@I
+3-1-1-1	28–29	loz-3.1.1	combined	Eb+	T53 S53 D53
+3-1-1-2	29	loz-2.1.3	scales	C-	natural harmonic melodic
+3-1-1-3	29	loz-3.1.3	intervals	Eb+	M3@I M6@I M3@IV M6@IV P4@V m6@III M6@II P8@I
+3-1-2-1	29–30	loz-3.1.1	combined	A+	T53 S53 D53
+3-1-2-2	30	loz-2.1.3	scales	F#-	natural harmonic melodic
+3-1-2-3	30	loz-3.1.3	intervals	A+	P5@I M2@IV m3@III M3@IV M3@V P5@V m7@V M3@I
+3-2-1-4	31	loz-3.1.3	intervals	D+	P5@I M2@IV m3@III M3@IV M3@V P5@V m7@V M3@I
+3-2-2-4	33	loz-3.1.3	intervals	Bb+	M3@I M6@I M3@IV M6@IV P4@V m6@III M6@II P8@I
+3-3-1-4	34	loz-3.1.3	intervals	B+	M3@I M6@I M3@IV M6@IV P4@V m6@III M6@II P8@I
+3-3-2-4	35	loz-3.1.3	intervals	Db+	P5@I M2@IV m3@III M3@IV M3@V P5@V m7@V M3@I
+3-Г-1-3	37	loz-3.1.3	intervals	F+	M3@I M6@I M3@IV M6@V P4@V m6@III M6@II P8@I
+3-Г-1-4	37	loz-3.Г.4	functions	G-	T53 T6 S53 S6 D53 D6 T53 S64 T53
+3-Г-2-3	38	loz-3.1.3	intervals	G+	P5@I M2@IV m3@III M3@IV M3@V P5@V m7@V M3@I
+3-Г-2-4	39	loz-3.Г.4	functions	B-	T53 T6 S53 S6 D53 D6 T53 S64 T53
+4-1-1-5	40	loz-4.1.5	intervals	D+	M3@I m3@II m3@III M2@IV m6@III P4@II m6@VII P5@I
+4-1-1-6	40	loz-4.1.6	bass	E	Б53 М53 Ув53 Ум53
+4-1-1-8	41	loz-4.1.8	functions	Bb+	T53 D6 T53 D64 T6 S53 S6 D53 T6
+4-1-2-5	42	loz-4.1.5	intervals	Bb+	M3@I m3@II m3@III M2@IV m6@III P4@II m6@VII P5@I
+4-1-2-6	42	loz-4.1.6	bass	E	Б53 М53 Ув53 Ум53
+4-1-2-8	42	loz-4.1.8	functions	D+	T53 D6 T53 D64 T6 S53 S6 D53 T6
+4-2-1-4	44	loz-4.2.4	intervals	B+	M3@I m3@III m3@VII M2@II m6@III P4@II m6@VII P5@I
+4-2-1-5	44	loz-4.2.5	functions	D+	T53 D6 T53 D64 T6 S53 S6 D53 T6
+4-2-2-4	45–46	loz-4.2.4	intervals	Db+	M3@I m3@III m3@VII M2@II m6@III P4@II m6@VII P5@I
+4-2-2-5	46	loz-4.2.5	functions	Bb+	T53 D6 T53 D64 T6 S53 S6 D53 T6
+4-3-1-2	47	loz-4.1.5	intervals	Db+	M3@I m3@II m3@III M2@IV m6@III P4@II m6@VII P5@I
+4-3-1-3	47	loz-4.3.3	bass	G	Б53 Б6 Б64 Ув53 М53 М6 М64 Ум53 D7
+4-3-2-2	48	loz-4.1.5	intervals	B+	m6@III M6@IV M6@V P5@V m7@V P5@VI m3@VII P1@I
+4-3-2-3	48	loz-4.3.3	bass	E	Б53 Б6 Б64 Ув53 М53 М6 М64 Ум53 D7
+4-Г-1-3	49	loz-4.Г.3	intervals	A+	P5@I m7@VII m6@VII m3@II M3@I m6@III M6@II P8@I
+4-Г-1-5	49	loz-4.Г.5	bass	E	Б53 Б6 Б64 М53 М6 М64 D7 Ув53 Ум53
+4-Г-1-6	49–50	loz-4.Г.6	functions	D-	T53 S64 D6 T53 S6 T64 S53 D7 T53
+4-Г-2-3	51	loz-4.Г.3	intervals	Eb+	P5@I m7@VII m6@VII m3@II M3@I m6@III M6@II P8@I
+4-Г-2-5	51	loz-4.Г.5	bass	G	Б53 Б6 Б64 М53 М6 М64 D7 Ув53 Ум53
+4-Г-2-6	51	loz-4.Г.6	functions	E-	T53 S64 D6 T53 S6 T64 S53 D7 T53
+5-1-1-1	52	loz-6.Г.1	translation		D#- Bb+ C## Abb B# F## C#+ Ab-
+5-1-1-2	52	loz-chain	chain	B	m3↑ P4↑ m6↑ M2↓ M7↓ P5↑ M3↑ m2↓ M6↓ m7↑ P8↓
+5-1-1-4	52	loz-dominant	functions_part	D+	D7 D65 D43 D2
+5-1-1-5	52	loz-progression1	functions	E+	T53 S64 D6 D65 T53 D64 T6 S53 D2 T6
+5-3-1-4	57–58	loz-progression1	functions	E+	T53 S64 D6 D65 T53 D64 T6 S53 D2 T6
+5-Г-1-1	59	loz-6.Г.1	translation		Db- B+ C# Ebb Gb- F#+ A# B##
+5-1-2-1	53	loz-6.Г.1	translation		F#- Ab+ G## Bbb Ebb A# Bb+ C#-
+5-1-2-2	53	loz-chain	chain	D	m3↑ P4↑ m6↑ M2↓ M7↓ P5↑ M3↑ m2↓ M6↓ m7↑ P8↓
+5-1-2-4	53	loz-dominant	functions_part	Bb+	D7 D65 D43 D2
+5-1-2-5	54	loz-progression1	functions	Ab+	T53 S64 D6 D65 T53 D64 T6 S53 D2 T6
+5-3-2-4	59	loz-progression1	functions	Eb+	T53 S64 D6 D65 T53 D64 T6 S53 D2 T6
+5-Г-2-1	60	loz-6.Г.1	translation		D#- Gb+ E## Abb E#- Fb+ Dbb C#
+6-Г-1-1	69	loz-6.Г.1	translation		Db- B+ C# Ebb Gb- F#+ A# B##
+6-Г-2-1	70	loz-6.Г.1	translation		D#- Gb+ E## Abb E#- Fb+ Dbb C#
+7-П-1-4	72	loz-7.П.4	bass_part	Eb	Б53 М53 Ув53 Ум53 Б6 М6 Б64 М64
+8-Э-1-1	75	loz-6.Г.1	translation_part		D## Ebb Gb+ F##- G## Db+ B#-
+8-Э-2-1	78	loz-6.Г.1	translation		F## Gbb Eb+ D#- B## Ebb Gb+ Ab-

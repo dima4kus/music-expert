@@ -1,0 +1,137 @@
+{
+  "train": {
+    "count": 1055,
+    "families": 121,
+    "sha256": "61c66ff276b70a31b345d618062d9ca145c858789f8671a2bb59b184f2384f3a",
+    "actions": {
+      "chain": 102,
+      "identify_interval": 100,
+      "convert": 100,
+      "build_chord": 100,
+      "degree": 100,
+      "build_scale": 100,
+      "list": 153,
+      "build_interval": 100,
+      "check_answer": 100,
+      "identify_chord": 100
+    },
+    "sources": {
+      "generator": 1000,
+      "loz2017": 55
+    },
+    "styles": {
+      "разговорный": 400,
+      "учебный": 455,
+      "краткий": 200
+    },
+    "clarify": 55,
+    "entities": {
+      "NOTE": 940,
+      "CHAIN": 82,
+      "INTERVAL": 768,
+      "DIRECTION": 790,
+      "KEY": 483,
+      "MODE": 483,
+      "SYSTEM": 112,
+      "CHORD": 480,
+      "DEGREE": 377,
+      "FORM": 183,
+      "PROPOSED_NOTE": 130,
+      "TARGET": 70,
+      "INVERSION": 10
+    }
+  },
+  "validation": {
+    "count": 12,
+    "families": 1,
+    "sha256": "a9a78df4322fa2f4061090726b843ed650144423fab279e1a3044ca05bcd45a6",
+    "actions": {
+      "build_scale": 2,
+      "list": 9,
+      "build_chord": 1
+    },
+    "sources": {
+      "infourok5": 12
+    },
+    "styles": {
+      "учебный": 12
+    },
+    "clarify": 0,
+    "entities": {
+      "KEY": 7,
+      "MODE": 7,
+      "FORM": 5,
+      "CHORD": 13,
+      "NOTE": 5,
+      "DIRECTION": 9,
+      "INTERVAL": 17
+    }
+  },
+  "test": {
+    "count": 12,
+    "families": 5,
+    "sha256": "23bd514dd18285c42ad00fa40b23dc064be12e785cef241b05324749517e8336",
+    "actions": {
+      "list": 7,
+      "chain": 4,
+      "build_scale": 1
+    },
+    "sources": {
+      "lira": 9,
+      "tag2021": 3
+    },
+    "styles": {
+      "учебный": 12
+    },
+    "clarify": 0,
+    "entities": {
+      "CHORD": 2,
+      "KEY": 8,
+      "MODE": 8,
+      "DIRECTION": 9,
+      "FORM": 7,
+      "CHAIN": 4,
+      "NOTE": 5,
+      "INTERVAL": 20,
+      "DEGREE": 6
+    }
+  },
+  "diagnostic": {
+    "count": 20,
+    "families": 10,
+    "sha256": "cceaebfbc8203753ec7a1f79832f6036bc32d17aacb3a3c0973b20fe9f2d977f",
+    "actions": {
+      "build_interval": 2,
+      "degree": 2,
+      "convert": 2,
+      "identify_interval": 2,
+      "build_scale": 2,
+      "check_answer": 2,
+      "build_chord": 2,
+      "identify_chord": 2,
+      "list": 2,
+      "chain": 2
+    },
+    "sources": {
+      "editor": 20
+    },
+    "styles": {
+      "разговорный": 20
+    },
+    "clarify": 1,
+    "entities": {
+      "NOTE": 17,
+      "INTERVAL": 9,
+      "FORM": 3,
+      "KEY": 9,
+      "MODE": 9,
+      "DIRECTION": 15,
+      "DEGREE": 2,
+      "SYSTEM": 2,
+      "CHORD": 7,
+      "TARGET": 2,
+      "PROPOSED_NOTE": 2,
+      "CHAIN": 1
+    }
+  }
+}

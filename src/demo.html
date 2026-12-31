@@ -1,0 +1,44 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music Expert · Практикум</title>
+<style>
+*{box-sizing:border-box}body{max-width:1080px;margin:6vh auto;padding:0 22px 40px;color:#192f34;background:#f7f5ef;font:16px/1.5 system-ui}
+header{display:flex;justify-content:space-between;border-bottom:1px solid #b6c5bd;padding-bottom:14px;color:#006654}
+h1{font:clamp(34px,5vw,60px)/1.1 Georgia;margin:38px 0 20px}button,textarea{font:inherit;border:1px solid #bdccc6;border-radius:10px;padding:12px;background:white;color:inherit}textarea{width:100%;font-size:20px;resize:vertical}button{cursor:pointer}button:hover{border-color:#008b75}#go{background:#005e50;color:white;padding:13px 30px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 24px}nav button{font-size:14px;padding:8px 13px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}article{min-width:0;padding:20px;background:white;border-radius:16px;border-top:4px solid #cbdbd7}article:first-child{border-color:#007561}small,summary{color:#546e69}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}h2{font-size:19px;margin:0}strong{display:block;color:#006352;font: bold 23px/1.45 Georgia;margin:14px 0;overflow-wrap:anywhere;white-space:pre-line}
+</style>
+<header><b>Music Expert</b><span>Теория музыки · v2.1</span></header>
+<h1>Как решить задание?</h1>
+<form><textarea aria-label="Задание" maxlength="350" required rows="2">Запиши гамму фа минор трех видов</textarea><nav></nav><button id="go">Решить и сравнить</button></form>
+<p id="terms" role="status"></p><section></section>
+<p><small>Проверяйте разбор перед использованием ответа. C D E F G A B — до ре ми фа соль ля си. Знаки # и b — диез и бемоль. Время указано для одного запроса без загрузки модели.</small></p>
+<script>
+const $=q=>document.querySelector(q),field=$('textarea')
+const examples={'Три вида':field.value,'Аккорд':'Построй D65 в ля миноре','Обращения':'Построй D7 и его обращения в ре мажоре','Интервал':'Построй большую терцию вверх от до','Список':'От звука ля выпиши интервалы — вверх ч4, ч8, вниз ч4.','Шаги словами':'Начни с до, затем малая терция вверх затем квинту вверх','Цепочка':'Начало до, дальше цепочка — ч4↓ б2↑ м3↑','Уточнение':'Построй м3 от до','Проверка':'В ре мажоре у D65 бас — ля. Я прав?'}
+function add(parent,tag,text){const el=document.createElement(tag);el.textContent=text;parent.append(el);return el}
+for(const [label,t] of Object.entries(examples)){const b=add($('nav'),'button',label);b.type='button';b.onclick=()=>{field.value=t;$('form').requestSubmit()}}
+function show(x){if(Array.isArray(x))return x.map(show).join(x.some(Array.isArray)?'\n':' · ');if(typeof x==='boolean')return x?'Верно':'Неверно';return typeof x==='object'?JSON.stringify(x):String(x)}
+$('form').onsubmit=async e=>{
+ e.preventDefault();$('#go').disabled=true;$('section').replaceChildren();$('#terms').textContent='Разбираю…'
+ try{
+ const text=field.value.trim()
+ const r=await fetch('/solve',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text})})
+ const data=await r.json();$('#terms').textContent='Словарь  ·  '+(data.terms.join('   /   ')||'совпадений нет')
+ if(data.assumptions.length)add($('#terms'),'div','В версии 2.1 принято '+data.assumptions.join(', '))
+ for(const [k,v] of Object.entries(data.methods)){
+ const card=add($('section'),'article','')
+ add(card,'h2',({candidate:'RuBERT + правила v2.1',grammar:'Правила v2.1',hybrid:'RuBERT + правила v1'})[k])
+ if(v.missing){
+  add(card,'strong','Уточните вид интервала')
+  add(card,'p',v.missing.map(w=>'«'+w+'»').join(', ')+'. Укажите качество, например «малую терцию» или «большую терцию».')
+  continue
+ }
+ if(k==='candidate'){
+ const info=add(card,'details','');add(info,'summary','Что распознала модель');add(info,'pre',data.typed.trim()+'\n'+v.raw_intent+' → '+v.command.intent)
+ }
+ add(card,'small',v.command.intent+'   ·   '+v.ms+' мс')
+ add(card,'strong',v.result.clarify?'Уточните '+v.result.clarify.map(x=>({direction:'направление',key:'тонику',mode:'лад',steps:'шаги',note:'ноту',notes:'ноты'})[x]||x).join(', '):show(v.result.answer))
+ for(const [t,x] of [['Команда',v.command],['Сущности',v.entities.map(s=>[Array.from(text).slice(s.start,s.end).join(''),s.type])]]){
+ const d=add(card,'details','');add(d,'summary',t);add(d,'pre',JSON.stringify(x,null,2))}
+ }}catch{$('#terms').textContent='Не удалось разобрать запрос. Проверьте текст и локальный сервер.'}finally{$('#go').disabled=false}}
+$('form').requestSubmit()
+</script></html>

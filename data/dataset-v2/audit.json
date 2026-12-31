@@ -1,0 +1,134 @@
+{
+  "fit": {
+    "n": 855,
+    "actions": {
+      "chain": 82,
+      "identify_interval": 80,
+      "convert": 80,
+      "build_chord": 80,
+      "degree": 80,
+      "list": 133,
+      "build_interval": 80,
+      "check_answer": 80,
+      "identify_chord": 80,
+      "build_scale": 80
+    },
+    "templates": 188,
+    "families": 101,
+    "parents": 135,
+    "spans": 4057,
+    "components_compared": 0,
+    "seen_components": 0,
+    "rows_with_seen_components": 0
+  },
+  "validation": {
+    "n": 12,
+    "actions": {
+      "build_scale": 2,
+      "list": 9,
+      "build_chord": 1
+    },
+    "templates": 8,
+    "families": 1,
+    "parents": 5,
+    "spans": 63,
+    "components_compared": 35,
+    "seen_components": 17,
+    "rows_with_seen_components": 9
+  },
+  "diagnostic": {
+    "n": 20,
+    "actions": {
+      "build_interval": 2,
+      "degree": 2,
+      "convert": 2,
+      "identify_interval": 2,
+      "build_scale": 2,
+      "check_answer": 2,
+      "build_chord": 2,
+      "identify_chord": 2,
+      "list": 2,
+      "chain": 2
+    },
+    "templates": 16,
+    "families": 10,
+    "parents": 20,
+    "spans": 78,
+    "components_compared": 23,
+    "seen_components": 4,
+    "rows_with_seen_components": 3
+  },
+  "test": {
+    "n": 12,
+    "actions": {
+      "list": 7,
+      "chain": 4,
+      "build_scale": 1
+    },
+    "templates": 9,
+    "families": 5,
+    "parents": 5,
+    "spans": 69,
+    "components_compared": 28,
+    "seen_components": 7,
+    "rows_with_seen_components": 4
+  },
+  "transfer": {
+    "n": 200,
+    "actions": {
+      "build_scale": 20,
+      "chain": 20,
+      "build_chord": 20,
+      "identify_chord": 20,
+      "list": 20,
+      "check_answer": 20,
+      "identify_interval": 20,
+      "build_interval": 20,
+      "degree": 20,
+      "convert": 20
+    },
+    "templates": 45,
+    "families": 20,
+    "parents": 20,
+    "spans": 851,
+    "components_compared": 243,
+    "seen_components": 34,
+    "rows_with_seen_components": 28
+  },
+  "school": {
+    "n": 73,
+    "actions": {
+      "list": 67,
+      "build_scale": 6
+    },
+    "templates": 20,
+    "families": 5,
+    "parents": 36,
+    "spans": 432,
+    "components_compared": 281,
+    "seen_components": 130,
+    "rows_with_seen_components": 50
+  },
+  "challenge": {
+    "n": 200,
+    "actions": {
+      "build_interval": 20,
+      "build_chord": 20,
+      "degree": 20,
+      "build_scale": 20,
+      "identify_interval": 20,
+      "identify_chord": 20,
+      "convert": 20,
+      "check_answer": 20,
+      "list": 20,
+      "chain": 20
+    },
+    "templates": 22,
+    "families": 20,
+    "parents": 20,
+    "spans": 824,
+    "components_compared": 260,
+    "seen_components": 67,
+    "rows_with_seen_components": 43
+  }
+}
